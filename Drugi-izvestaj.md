@@ -1,4 +1,5 @@
-*Omogućeno je kretanje kroz prostor i implementirana je promena tacke pogleda(rotacija kamere) mišem i strelicama.
-*Postavljen nišan na centar trenutnog pogleda kamere.
+* Omogućeno je kretanje kroz prostor i implementirana je promena tacke pogleda(rotacija kamere) mišem i strelicama.
+
+* Postavljen nišan na centar trenutnog pogleda kamere.
 
 [Snippet](https://gyazo.com/77fc6fc25bb3bbd34eb419cb8a8fc073)
