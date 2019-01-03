@@ -1,4 +1,4 @@
-* Omogućeno je kretanje kroz prostor i implementirana je promena tacke pogleda(rotacija kamere) mišem i strelicama.
+* Omogućeno je kretanje kroz prostor i implementirana je promena tačke pogleda(rotacija kamere) mišem i strelicama.
 * Omogućeno centriranje miša unutar prozora.
 * Postavljen nišan na centar trenutnog pogleda kamere.
 
