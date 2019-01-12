@@ -6,4 +6,4 @@
 [Snippet](https://streamable.com/789ey)
 
 
-Za sledeci izvestaj ce biti dodati svi preostali tipovi kretanja,popraviti osvetljenje , razradice se nivo i dodati neka vrsta gameplay-a
+Za sledeci izvestaj ce biti dodati svi preostali tipovi kretanja, popravice se osvetljenje , razradice se nivo i dodati neka vrsta gameplay-a
